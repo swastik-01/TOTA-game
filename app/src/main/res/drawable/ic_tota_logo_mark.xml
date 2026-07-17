@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- Outer Frame -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#00F2FE"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M3,7 L12,2 L21,7 L21,17 L12,22 L3,17 Z" />
+
+    <!-- T Beam -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#00FF87"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M7,9 L17,9 M12,9 L12,18" />
+
+    <!-- Out-of-Bounds Escape Arrow -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#00F2FE"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,9 L18,4 M18,4 L14,4 M18,4 L18,8" />
+</vector>

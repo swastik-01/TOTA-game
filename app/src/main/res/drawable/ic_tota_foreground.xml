@@ -1,0 +1,56 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Portal Frame (Sleek Isometric Box) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#1F2D40"
+        android:strokeWidth="2.5"
+        android:pathData="M24,32 L54,16 L84,32 L84,76 L54,92 L24,76 Z" />
+        
+    <!-- Top Isometric Face Subtle Glow -->
+    <path
+        android:fillColor="#00F2FE"
+        android:fillAlpha="0.08"
+        android:pathData="M24,32 L54,16 L84,32 L54,48 Z" />
+
+    <!-- Inner Grid Lines -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#00F2FE"
+        android:strokeAlpha="0.3"
+        android:strokeWidth="1.5"
+        android:pathData="M54,48 L54,92 M24,32 L54,48 M84,32 L54,48" />
+
+    <!-- Isometric Glowing 'T' Monogram -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#00FF87"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M34,40 L74,40 M54,40 L54,78" />
+
+    <!-- Escaping Out-Of-Bounds Arrow / Beam -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#00F2FE"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,40 L78,22 M78,22 L64,22 M78,22 L78,34" />
+
+    <!-- Corner Neon Accents -->
+    <path
+        android:fillColor="#00F2FE"
+        android:pathData="M24,32 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path
+        android:fillColor="#00FF87"
+        android:pathData="M84,32 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,16 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+</vector>

@@ -1,0 +1,20 @@
+package com.outofbounds;
+
+enum ConditionType {
+    BRIGHTNESS_LOW,
+    BRIGHTNESS_HIGH,
+    AIRPLANE_ON,
+    AIRPLANE_OFF,
+    CHARGING,
+    APP_RETURNED,
+    VOLUME_MAX,
+    VOLUME_MIN,
+    DATE_YESTERDAY,
+    SHAKE,
+    DARK_MODE,
+    LIGHT_MODE,
+    LANDSCAPE,
+    PORTRAIT,
+    ROTATION_LOCK_ON,
+    ROTATION_LOCK_OFF
+}
