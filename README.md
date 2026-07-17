@@ -6,6 +6,16 @@ The game reads hardware sensors and OS signals—such as system brightness, Airp
 
 ---
 
+## 📥 Direct APK Download
+
+You can download the compiled and signed release APK directly from the GitHub releases:
+👉 **[Download TOTA APK (v0.1.0)](https://github.com/swastik-01/TOTA-game/releases/download/v0.1.0/TOTA-android-v0.1.0-signed.apk)**
+
+*(Or browse all releases and version history in the [GitHub Releases](https://github.com/swastik-01/TOTA-game/releases) page).*
+
+---
+
+
 ## 🎮 Concept & Gameplay Mechanics
 
 The core philosophy of TOTA is **out-of-the-app execution**. The game operates on a minimalist layout, presenting a cryptic clue for each level. The player must deduce which physical setting on their phone matches the clue and modify it.
